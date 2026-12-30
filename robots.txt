@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aurasand.github.io/site/sitemap.xml
+Sitemap: https://luyiwind.github.io/AuraSand/sitemap.xml
